@@ -35,10 +35,9 @@
             <div class="logo">✒️ {{ titulo_web }}</div>
             <nav>
                 <ul class="nav-menu">
-                    <li><a href="#">Inicio</a></li>
-                    <li><a href="#">Episodios</a></li>
-                    <li><a href="#">El Blog</a></li>
-                    <li><a href="#">Contacto</a></li>
+                    {% for option in options_menu %}
+                        <li><a href="{{ option.url }}" target="_self" title="{{ option.name }}" aria-label="{{ option.name }}">{{ option.name }}</a></li>
+                    {% endfor %}
                 </ul>
             </nav>
         </div>
@@ -103,7 +102,7 @@
 
     <!-- PIE DE PÁGINA -->
     <footer>
-        <p>&copy; 2026 Entre Líneas Podcast. Escúchanos en Spotify y Apple Podcasts.</p>
+        <p>&copy; {{ titulo_web }}. Escúchanos en Spotify y Apple Podcasts.</p>
     </footer>
 
 </body>
