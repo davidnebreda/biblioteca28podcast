@@ -3,11 +3,108 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inicio - Biblioteca 28 Podcast</title>
+    <title>Entre Líneas - Podcast de Literatura</title>
+    <link rel="apple-touch-icon" sizes="57x57" href="{{ url_for('static', filename='images/apple-icon-57x57.png') }}">
+    <link rel="apple-touch-icon" sizes="60x60" href="{{ url_for('static', filename='images/apple-icon-60x60.png') }}">
+    <link rel="apple-touch-icon" sizes="72x72" href="{{ url_for('static', filename='images/apple-icon-72x72.png') }}">
+    <link rel="apple-touch-icon" sizes="76x76" href="{{ url_for('static', filename='images/apple-icon-76x76.png') }}">
+    <link rel="apple-touch-icon" sizes="114x114" href="{{ url_for('static', filename='images/apple-icon-114x114.png') }}">
+    <link rel="apple-touch-icon" sizes="120x120" href="{{ url_for('static', filename='images/apple-icon-120x120.png') }}">
+    <link rel="apple-touch-icon" sizes="144x144" href="{{ url_for('static', filename='images/apple-icon-144x144.png') }}">
+    <link rel="apple-touch-icon" sizes="152x152" href="{{ url_for('static', filename='images/apple-icon-152x152.png') }}">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ url_for('static', filename='images/apple-icon-180x180.png') }}">
+    <link rel="icon" type="image/png" sizes="192x192"  href="{{ url_for('static', filename='images/android-icon-192x192.png') }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ url_for('static', filename='images/favicon-32x32.png') }}">
+    <link rel="icon" type="image/png" sizes="96x96" href="{{ url_for('static', filename='images/favicon-96x96.png') }}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ url_for('static', filename='images/favicon-16x16.png') }}">
+    <link rel="manifest" href="{{ url_for('static', filename='images/manifest.json') }}">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bulma/1.0.4/css/bulma.min.css" integrity="sha512-yh2RE0wZCVZeysGiqTwDTO/dKelCbS9bP2L94UvOFtl/FKXcNAje3Y2oBg/ZMZ3LS1sicYk4dYVGtDex75fvvA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" integrity="sha512-c42qTSw/wPZ3/5LBzD+Bw5f7bSF2oxou6wEb+I/lqeaKV5FDIfMvvRp772y4jcJLKuGUOpbJMdg/BTl50fJYAw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/scripts.css') }}">
 </head>
 <body>
-    <h1>Biblioteca 28 Home</h1>
 
-    <script src="{{ url_for('static', filename='js/index.js') }}" type="module"></script>
+    <!-- CABECERA -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">✒️ {{ titulo_web }}</div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Episodios</a></li>
+                    <li><a href="#">El Blog</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ÚLTIMO EPISODIO (HERO) -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-tag">Último Episodio</span>
+            <h1>Ep. 24: El Realismo Mágico y el Legado de Macondo</h1>
+            <p>Analizamos cómo la literatura hispanoamericana transformó lo cotidiano en fantástico. Prepara un café y acompáñanos en este viaje.</p>
+            
+            <!-- Reproductor de Audio Nativo -->
+            <div class="audio-player">
+                <audio controls>
+                    <source src="#" type="audio/mpeg">
+                    Tu navegador no soporta este elemento de audio.
+                </audio>
+            </div>
+        </div>
+    </section>
+
+    <!-- CUADRÍCULA DE ARTÍCULOS / EPISODIOS ANTERIORES -->
+    <main class="main-content">
+        <h2 class="section-title">Entradas recientes</h2>
+        
+        <div class="blog-grid">
+            <!-- Tarjeta 1 -->
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=500" alt="Libro abierto" class="card-img">
+                <div class="card-body">
+                    <span class="card-date">10 de Junio, 2026</span>
+                    <h3 class="card-title">Top 5: Novelas distópicas que predijeron el futuro</h3>
+                    <p>Un repaso por aquellas obras que, más que ficción, parecen crónicas de nuestra era actual...</p>
+                    <a href="#" class="card-btn">Leer más →</a>
+                </div>
+            </article>
+
+            <!-- Tarjeta 2 -->
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?q=80&w=500" alt="Persona escribiendo" class="card-img">
+                <div class="card-body">
+                    <span class="card-date">03 de Junio, 2026</span>
+                    <h3 class="card-title">El arte de construir personajes inolvidables</h3>
+                    <p>¿Qué hace que nos importen los protagonistas? Analizamos las técnicas de los grandes maestros de la tinta.</p>
+                    <a href="#" class="card-btn">Leer más →</a>
+                </div>
+            </article>
+
+            <!-- Tarjeta 3 -->
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1491845338259-4e2b1f511718?q=80&w=500" alt="Biblioteca antigua" class="card-img">
+                <div class="card-body">
+                    <span class="card-date">27 de Mayo, 2026</span>
+                    <h3 class="card-title">Ep. 23: Desentrañando la Novela Negra</h3>
+                    <p>Exploramos los callejones oscuros del género policial y los arquetipos del detective clásico en la literatura.</p>
+                    <a href="#" class="card-btn">Leer más →</a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>&copy; 2026 Entre Líneas Podcast. Escúchanos en Spotify y Apple Podcasts.</p>
+    </footer>
+
 </body>
 </html>
